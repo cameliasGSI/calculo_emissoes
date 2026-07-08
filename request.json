@@ -1,0 +1,1 @@
+{"userId": "123e4567-e89b-12d3-a456-426614174000", "trajetos": [{"origem": "Lisboa", "destino": "Porto", "distancia": 320, "modoTransporte": "LIGEIRO_ELETRICO", "pais": "PT"}], "veiculoUtilizado": "LIGEIRO_ELETRICO", "veiculoBaseline": "LIGEIRO_GASOLINA"} 
